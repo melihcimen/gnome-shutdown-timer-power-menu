@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt=""></p>
+
 # Shutdown Timer in Power Menu
 
 A GNOME Shell extension that puts a power-off timer slider in the power menu
@@ -5,6 +7,8 @@ of Quick Settings, right under Log Out.
 
 Drag the slider to pick a time. The time the computer will turn off is shown
 next to it. Drag it back to 0 to cancel the timer.
+
+![The power menu with the timer slider under Log Out](screenshots/power-menu.png)
 
 ## Why
 
