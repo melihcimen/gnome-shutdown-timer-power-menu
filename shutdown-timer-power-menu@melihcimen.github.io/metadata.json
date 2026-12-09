@@ -1,0 +1,9 @@
+{
+  "uuid": "shutdown-timer-power-menu@melihcimen.github.io",
+  "name": "Shutdown Timer in Power Menu",
+  "description": "Adds a power-off timer slider to the power menu in Quick Settings, under Log Out. Needs the Shutdown Timer extension by Deminder, which does the actual scheduling. Its own Quick Settings tile is hidden.",
+  "url": "https://github.com/melihcimen/gnome-shutdown-timer-power-menu",
+  "shell-version": ["50"],
+  "session-modes": ["user"],
+  "version": 1
+}
