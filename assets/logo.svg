@@ -2,6 +2,7 @@
 <rect x="16" y="16" width="224" height="224" rx="48" fill="#2d2d2d"/>
 <rect x="16.5" y="16.5" width="223" height="223" rx="47.5" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
 
-<path d="M98 66 a44 44 0 1 0 60 0" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M128 46 v46" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<path d="M58 190 H198" stroke="rgba(246,245,244,.38)" stroke-width="12" stroke-linecap="round"/><path d="M58 190 H138" stroke="#f6f5f4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="138" cy="190" r="16" fill="#e95420"/>
+<path d="M99.7 67.7 A40 40 0 1 0 156.3 67.7" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M128 52 V92" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M56 180 H200" stroke="rgba(246,245,244,.38)" stroke-width="14" stroke-linecap="round"/>
+<path d="M56 180 H140" stroke="#e95420" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="140" cy="180" r="18" fill="#f6f5f4"/>
 </svg>
